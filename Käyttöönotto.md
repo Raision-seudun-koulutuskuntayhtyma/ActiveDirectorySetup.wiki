@@ -49,5 +49,13 @@ Kun luodaan kokonaisuudessaan uusi järjestelmä luodaan hakemistopuiden **mets�
 
 _Kuvassa luodaan uusi metsä ja samalla toimialue `firma.intra`. Toimialuepääte `intra` on tarkoitettu ainoastaa organisaation sisäiseen liikenteeseen._
 
+Kun luodaan ensimmäinen hakemistopalvelin, samalla asennetaan DNS-palvelin ja koneesta tulee metsää hallitseva hakemistopalvelin **Global Catalog Server (GC)**.
+
+![Metsän hallintapalvelimen asetukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/ActiveDirectorySetup/blob/main/docs/pictures/ForestSettings.png)
+
+_Asetuksissa määritellään kuinka vanhoja Windows Server -versioita voi käyttää metsässä tai toimialueessa (1), asennetaanko DNS-palvelin (2) ja mikä on hakemistopalvelimen tietojen palautussalasana (3). Termi RODC viittaa palvelimeen, jossa on tarvittavat tiedot, mutta jonka tietoja ei voi suoraan päivittää, vaan se saa tietonsa toiselta palvelimelta._
+
+
+
 
 
