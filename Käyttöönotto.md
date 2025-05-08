@@ -30,5 +30,19 @@ Kun rooli ja siihen liittyvät ominaisuudet on valittu, on mahdollista tallentaa
 
 _Palvelin voidaan käynnistää automaattisesti uudelleen roolin lisäyksen jälkeen (1). Tehdyt asetukset saadaan tallennettua XML-muodossa (2)._
 
+# Hakemistopalvelun asetukset
+Roolin lisäyksen jälkeen käynnistetään palvelun konfigurointi-ohjelma. 
+
+![Hakemistopalvelun konfigurointivaihtoehdot](https://github.com/Raision-seudun-koulutuskuntayhtyma/ActiveDirectorySetup/blob/main/docs/pictures/StartConfiguration.png)
+
+_Ohjelman voi käynnistää roolien lisäys -dialogista (1) tai jos se on jo suljettu ilmoituksista (2)._
+
+Konfigurointiohjelma tarjoaa mahdollisuuden kokonaan uuden AD-järjestelmän luomiseen tai uuden hakemistopalvelimen lisäämiseen olemassa olevaan järjestelmään.
+
+![Käyttööottovaihtoehdot](https://github.com/Raision-seudun-koulutuskuntayhtyma/ActiveDirectorySetup/blob/main/docs/pictures/DeploymentChoiset.png)
+
+_Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevaan järjestelmään vai luodaanko uusi järjestelmä (forest) (1). Jos täydennetään olemassa olevaa järjestelmää annetaan toimialueen tai metsän nimi (2) sekä käyttäjätunnus, jolla on oikeudet lisäämiseen (3)._ 
+
+
 
 
